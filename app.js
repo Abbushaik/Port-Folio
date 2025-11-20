@@ -1,3 +1,10 @@
+// Disable right-click on entire website
+document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
+
+
+
 /*Pre loader Code Starts */
 function loader() {
   document.querySelector(".loader-container").classList.add("fade-out");
